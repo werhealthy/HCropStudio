@@ -1,0 +1,4 @@
+tell application "Adobe Photoshop 2026"
+  activate
+  do javascript file (POSIX file "/Users/francesco.cerisano/Documents/HCropStudio/workspace/master/analyze-master-candidate.jsx")
+end tell

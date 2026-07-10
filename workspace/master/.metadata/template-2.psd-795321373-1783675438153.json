@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "formats": [
+    {
+      "id": "1080x1920",
+      "label": "1080x1920",
+      "width": 1080,
+      "height": 1920,
+      "ratio": "1080:1920"
+    },
+    {
+      "id": "1080x1080",
+      "label": "1080x1080",
+      "width": 1080,
+      "height": 1080,
+      "ratio": "1080:1080"
+    },
+    {
+      "id": "970x470",
+      "label": "970x470",
+      "width": 970,
+      "height": 470,
+      "ratio": "970:470"
+    },
+    {
+      "id": "970x250_v2",
+      "label": "970x250_v2",
+      "width": 970,
+      "height": 250,
+      "ratio": "970:250"
+    },
+    {
+      "id": "970x250_v1",
+      "label": "970x250_v1",
+      "width": 970,
+      "height": 250,
+      "ratio": "970:250"
+    },
+    {
+      "id": "960x540",
+      "label": "960x540",
+      "width": 960,
+      "height": 540,
+      "ratio": "960:540"
+    },
+    {
+      "id": "750x320",
+      "label": "750x320",
+      "width": 750,
+      "height": 320,
+      "ratio": "750:320"
+    },
+    {
+      "id": "728x90_v1",
+      "label": "728x90_v1",
+      "width": 728,
+      "height": 90,
+      "ratio": "728:90"
+    },
+    {
+      "id": "640x360",
+      "label": "640x360",
+      "width": 640,
+      "height": 360,
+      "ratio": "640:360"
+    },
+    {
+      "id": "540x540",
+      "label": "540x540",
+      "width": 540,
+      "height": 540,
+      "ratio": "540:540"
+    },
+    {
+      "id": "540x300",
+      "label": "540x300",
+      "width": 540,
+      "height": 300,
+      "ratio": "540:300"
+    },
+    {
+      "id": "320x100_v2",
+      "label": "320x100_v2",
+      "width": 320,
+      "height": 100,
+      "ratio": "320:100"
+    },
+    {
+      "id": "320x100_v1",
+      "label": "320x100_v1",
+      "width": 320,
+      "height": 100,
+      "ratio": "320:100"
+    },
+    {
+      "id": "300x250",
+      "label": "300x250",
+      "width": 300,
+      "height": 250,
+      "ratio": "300:250"
+    },
+    {
+      "id": "300x100",
+      "label": "300x100",
+      "width": 300,
+      "height": 100,
+      "ratio": "300:100"
+    },
+    {
+      "id": "300x600",
+      "label": "300x600",
+      "width": 300,
+      "height": 600,
+      "ratio": "300:600"
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "sourcePath": "/Users/francesco.cerisano/Documents/HCropStudio/workspace/master/template-2.psd",
+  "sourceMtimeMs": 1783675438152.888,
+  "sourceSize": 795321373,
+  "analyzedAt": "2026-07-10T09:24:01.808Z",
+  "fileName": "template-2.psd",
+  "size": 795321373
+}

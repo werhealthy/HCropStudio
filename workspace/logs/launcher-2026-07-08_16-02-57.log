@@ -1,0 +1,36 @@
+▶ HCropStudio
+Cartella: /Users/francesco.cerisano/Documents/HCropStudio
+Porta: 4177
+Photoshop: Adobe Photoshop 2026
+Placeholder: IMAGE_PLACEHOLDER
+Log: /Users/francesco.cerisano/Documents/HCropStudio/workspace/logs/launcher-2026-07-08_16-02-57.log
+
+Node: v20.20.0 (/Users/francesco.cerisano/.nvm/versions/node/v20.20.0/bin/node)
+npm: 10.8.2 (/Users/francesco.cerisano/.nvm/versions/node/v20.20.0/bin/npm)
+
+Creo la build dell'interfaccia...
+
+> hcropstudio@0.1.0 build
+> tsc && vite build
+
+vite v5.4.21 building for production...
+transforming...
+
+/fonts/title.woff2 referenced in /fonts/title.woff2 didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/title.ttf referenced in /fonts/title.ttf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+
+/fonts/title.otf referenced in /fonts/title.otf didn't resolve at build time, it will remain unchanged to be resolved at runtime
+✓ 1588 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.27 kB
+dist/assets/index-BbZk5G50.css   18.53 kB │ gzip:  4.56 kB
+dist/assets/index-J8OFcyHN.js   198.25 kB │ gzip: 61.89 kB
+✓ built in 1.63s
+Avvio il server locale su http://127.0.0.1:4177
+
+> hcropstudio@0.1.0 start
+> node server/index.js --serve-dist
+
+{"time":"2026-07-08T14:03:02.530Z","source":"server","message":"HCropStudio server started","details":{"port":4177,"rootDir":"/Users/francesco.cerisano/Documents/HCropStudio","placeholderName":"IMAGE_PLACEHOLDER"}}

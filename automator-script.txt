@@ -1,0 +1,9 @@
+Script da incollare in Automator > Applicazione > Esegui script shell:
+
+cd "/PERCORSO/DOVE/HAI/ESTRATTO/HCropStudio"
+./start-hcropstudio.command
+
+Esempio, se lo estrai in Desktop:
+
+cd "$HOME/Desktop/HCropStudio"
+./start-hcropstudio.command
